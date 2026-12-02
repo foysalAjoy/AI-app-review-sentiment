@@ -1,0 +1,18 @@
+{
+  "model": "Logistic Regression",
+  "hyperparameters": {
+    "ngram_range": "(1, 2)",
+    "param": 1.0
+  },
+  "test_metrics": {
+    "accuracy": 0.8552,
+    "f1_macro": 0.8495,
+    "roc_auc": 0.9164
+  },
+  "train_size": 58245,
+  "sklearn_version": "1.6.1",
+  "labels": {
+    "0": "Negative",
+    "1": "Positive"
+  }
+}
